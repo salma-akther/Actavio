@@ -1,0 +1,1306 @@
+﻿[INFO] Scanning for projects...
+Downloading from central: https://repo.maven.apache.org/maven2/io/github/git-commit-id/maven-metadata.xml
+Downloading from central: https://repo.maven.apache.org/maven2/org/cyclonedx/maven-metadata.xml
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/maven-metadata.xml
+Downloading from central: https://repo.maven.apache.org/maven2/org/flywaydb/maven-metadata.xml
+Progress (1): 255 B
+Progress (2): 255 B | 243 B
+Progress (3): 255 B | 243 B | 234 B
+Progress (4): 255 B | 243 B | 234 B | 249 B
+                                           
+Downloaded from central: https://repo.maven.apache.org/maven2/org/flywaydb/maven-metadata.xml (234 B at 553 B/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/maven-metadata.xml (249 B at 588 B/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/github/git-commit-id/maven-metadata.xml (255 B at 602 B/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/cyclonedx/maven-metadata.xml (243 B at 574 B/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/liquibase/maven-metadata.xml
+Downloading from central: https://repo.maven.apache.org/maven2/org/jooq/maven-metadata.xml
+Downloading from central: https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/maven-metadata.xml
+Downloading from central: https://repo.maven.apache.org/maven2/org/graalvm/buildtools/maven-metadata.xml
+Progress (1): 375 B
+Progress (2): 375 B | 242 B
+Progress (3): 375 B | 242 B | 243 B
+                                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/maven-metadata.xml (375 B at 8.9 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/graalvm/buildtools/maven-metadata.xml (242 B at 5.5 kB/s)
+Progress (2): 243 B | 398 B
+                           
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-metadata.xml
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/mojo/maven-metadata.xml
+Downloaded from central: https://repo.maven.apache.org/maven2/org/liquibase/maven-metadata.xml (243 B at 5.4 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/jooq/maven-metadata.xml (398 B at 8.1 kB/s)
+Progress (1): 3.1 kB
+Progress (2): 3.1 kB | 4.6 kB
+Progress (2): 7.7 kB | 4.6 kB
+Progress (2): 7.7 kB | 9.7 kB
+Progress (2): 12 kB | 9.7 kB 
+Progress (2): 17 kB | 9.7 kB
+Progress (2): 17 kB | 14 kB 
+Progress (2): 20 kB | 14 kB
+Progress (2): 21 kB | 14 kB
+                           
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-metadata.xml (14 kB at 310 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/mojo/maven-metadata.xml (21 kB at 237 kB/s)
+[INFO] 
+[INFO] ------------------------< com.actavio:actavio >-------------------------
+[INFO] Building actavio 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.0.2:run (default-cli) > test-compile @ actavio >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ actavio ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ actavio ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 5 source files with javac [debug parameters release 21] to target\classes
+.\mvnw.cmd : WARNING: A terminally deprecated method in 
+sun.misc.Unsafe has been called
+In Zeile:1 Zeichen:1
++ .\mvnw.cmd spring-boot:run 2>&1 | Out-File -FilePath 
+run.log -Encodin ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING: A term. 
+   ..has been called:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called 
+by lombok.permit.Permit
+WARNING: Please consider reporting this to the maintainers of 
+class lombok.permit.Permit
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed 
+in a future release
+[WARNING] /D:/salma/Taubetech_Projects/actavio_new/actavio/src/main/java/com/actavio/actavio/auth/model/User.java:[31,21] @Builder will ignore the initializing expression entirely. If you want the initializing expression to serve as default, add @Builder.Default. If it is not supposed to be settable during building, make the field final.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ actavio ---
+[INFO] skip non existing resourceDirectory D:\salma\Taubetech_Projects\actavio_new\actavio\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ actavio ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 21] to target\test-classes
+[INFO] 
+[INFO] <<< spring-boot:4.0.2:run (default-cli) < test-compile @ actavio <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.0.2:run (default-cli) @ actavio ---
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-buildpack-platform/4.0.2/spring-boot-buildpack-platform-4.0.2.jar
+Downloading from central: https://repo.maven.apache.org/maven2/net/java/dev/jna/jna-platform/5.17.0/jna-platform-5.17.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/net/java/dev/jna/jna/5.17.0/jna-5.17.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.27.1/commons-compress-1.27.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.16.0/commons-lang3-3.16.0.jar
+Progress (1): 0.9/328 kB
+Progress (1): 2.3/328 kB
+Progress (2): 2.3/328 kB | 0/1.1 MB
+Progress (3): 2.3/328 kB | 0/1.1 MB | 0.9/674 kB
+Progress (3): 2.3/328 kB | 0/1.1 MB | 2.3/674 kB
+Progress (3): 2.3/328 kB | 0/1.1 MB | 3.6/674 kB
+Progress (3): 2.3/328 kB | 0/1.1 MB | 5.0/674 kB
+Progress (3): 2.3/328 kB | 0/1.1 MB | 6.4/674 kB
+Progress (3): 2.3/328 kB | 0/1.1 MB | 7.7/674 kB
+Progress (3): 2.3/328 kB | 0/1.1 MB | 9.1/674 kB
+Progress (3): 2.3/328 kB | 0/1.1 MB | 10/674 kB 
+Progress (3): 2.3/328 kB | 0/1.1 MB | 12/674 kB
+Progress (3): 2.3/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 3.6/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 5.0/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 6.4/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 7.7/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 9.1/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 10/328 kB | 0/1.1 MB | 13/674 kB 
+Progress (3): 10/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 12/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 13/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 13/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 15/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 16/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 17/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 19/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 20/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 21/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 23/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 24/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 25/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 26/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 27/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 27/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 29/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 29/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 30/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 31/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 31/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 33/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 33/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 33/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 34/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 34/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 36/328 kB | 0/1.1 MB | 13/674 kB
+Progress (3): 36/328 kB | 0/1.1 MB | 13/674 kB
+Progress (4): 36/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 37/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 37/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 37/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 38/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 38/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 38/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 40/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 40/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 40/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 40/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 40/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 41/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 41/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 41/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 42/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 42/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 42/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 42/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 42/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 44/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 44/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 44/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 45/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 45/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 45/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 45/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 45/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 49/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 49/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 49/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 49/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 54/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 54/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 54/328 kB | 0/1.1 MB | 13/674 kB | 0/1.4 MB
+Progress (4): 54/328 kB | 0/1.1 MB | 15/674 kB | 0/1.4 MB
+Progress (4): 58/328 kB | 0/1.1 MB | 15/674 kB | 0/1.4 MB
+Progress (4): 58/328 kB | 0/1.1 MB | 16/674 kB | 0/1.4 MB
+Progress (4): 58/328 kB | 0/1.1 MB | 16/674 kB | 0/1.4 MB
+Progress (4): 58/328 kB | 0/1.1 MB | 16/674 kB | 0/1.4 MB
+Progress (4): 58/328 kB | 0/1.1 MB | 17/674 kB | 0/1.4 MB
+Progress (4): 62/328 kB | 0/1.1 MB | 17/674 kB | 0/1.4 MB
+Progress (4): 62/328 kB | 0/1.1 MB | 17/674 kB | 0/1.4 MB
+Progress (4): 62/328 kB | 0/1.1 MB | 18/674 kB | 0/1.4 MB
+Progress (4): 62/328 kB | 0/1.1 MB | 18/674 kB | 0/1.4 MB
+Progress (4): 62/328 kB | 0/1.1 MB | 18/674 kB | 0/1.4 MB
+Progress (4): 62/328 kB | 0/1.1 MB | 20/674 kB | 0/1.4 MB
+Progress (4): 66/328 kB | 0/1.1 MB | 20/674 kB | 0/1.4 MB
+Progress (4): 66/328 kB | 0/1.1 MB | 20/674 kB | 0/1.4 MB
+Progress (4): 66/328 kB | 0/1.1 MB | 21/674 kB | 0/1.4 MB
+Progress (4): 66/328 kB | 0/1.1 MB | 21/674 kB | 0/1.4 MB
+Progress (4): 66/328 kB | 0/1.1 MB | 23/674 kB | 0/1.4 MB
+Progress (4): 66/328 kB | 0/1.1 MB | 23/674 kB | 0/1.4 MB
+Progress (4): 66/328 kB | 0/1.1 MB | 23/674 kB | 0/1.4 MB
+Progress (4): 66/328 kB | 0/1.1 MB | 24/674 kB | 0/1.4 MB
+Progress (4): 70/328 kB | 0/1.1 MB | 24/674 kB | 0/1.4 MB
+Progress (4): 70/328 kB | 0/1.1 MB | 24/674 kB | 0/1.4 MB
+Progress (4): 70/328 kB | 0/1.1 MB | 24/674 kB | 0/1.4 MB
+Progress (4): 70/328 kB | 0/1.1 MB | 25/674 kB | 0/1.4 MB
+Progress (4): 70/328 kB | 0/1.1 MB | 25/674 kB | 0/1.4 MB
+Progress (4): 70/328 kB | 0/1.1 MB | 27/674 kB | 0/1.4 MB
+Progress (4): 70/328 kB | 0/1.1 MB | 27/674 kB | 0/1.4 MB
+Progress (4): 75/328 kB | 0/1.1 MB | 27/674 kB | 0/1.4 MB
+Progress (4): 75/328 kB | 0/1.1 MB | 28/674 kB | 0/1.4 MB
+Progress (4): 75/328 kB | 0/1.1 MB | 28/674 kB | 0/1.4 MB
+Progress (4): 75/328 kB | 0/1.1 MB | 28/674 kB | 0/1.4 MB
+Progress (4): 75/328 kB | 0/1.1 MB | 29/674 kB | 0/1.4 MB
+Progress (4): 75/328 kB | 0/1.1 MB | 31/674 kB | 0/1.4 MB
+Progress (4): 75/328 kB | 0/1.1 MB | 31/674 kB | 0/1.4 MB
+Progress (4): 75/328 kB | 0/1.1 MB | 31/674 kB | 0/1.4 MB
+Progress (4): 79/328 kB | 0/1.1 MB | 31/674 kB | 0/1.4 MB
+Progress (5): 79/328 kB | 0/1.1 MB | 31/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 79/328 kB | 0/1.1 MB | 32/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 79/328 kB | 0/1.1 MB | 32/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 79/328 kB | 0/1.1 MB | 32/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 83/328 kB | 0/1.1 MB | 32/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 83/328 kB | 0/1.1 MB | 32/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 83/328 kB | 0/1.1 MB | 32/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 83/328 kB | 0/1.1 MB | 33/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 83/328 kB | 0/1.1 MB | 33/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 83/328 kB | 0/1.1 MB | 33/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 83/328 kB | 0/1.1 MB | 35/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 83/328 kB | 0/1.1 MB | 35/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 83/328 kB | 0/1.1 MB | 35/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 83/328 kB | 0/1.1 MB | 35/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 83/328 kB | 0/1.1 MB | 36/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 83/328 kB | 0/1.1 MB | 36/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 83/328 kB | 0/1.1 MB | 36/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 83/328 kB | 0/1.1 MB | 36/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 83/328 kB | 0/1.1 MB | 38/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 83/328 kB | 0/1.1 MB | 38/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 87/328 kB | 0/1.1 MB | 38/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 87/328 kB | 0/1.1 MB | 38/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 87/328 kB | 0/1.1 MB | 39/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 87/328 kB | 0/1.1 MB | 39/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 87/328 kB | 0/1.1 MB | 39/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 87/328 kB | 0/1.1 MB | 39/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 87/328 kB | 0/1.1 MB | 40/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 87/328 kB | 0.1/1.1 MB | 40/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 92/328 kB | 0.1/1.1 MB | 40/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 92/328 kB | 0.1/1.1 MB | 40/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 92/328 kB | 0.1/1.1 MB | 40/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 92/328 kB | 0.1/1.1 MB | 42/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 92/328 kB | 0.1/1.1 MB | 43/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 92/328 kB | 0.1/1.1 MB | 43/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 92/328 kB | 0.1/1.1 MB | 43/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 96/328 kB | 0.1/1.1 MB | 43/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 96/328 kB | 0.1/1.1 MB | 43/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 96/328 kB | 0.1/1.1 MB | 43/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 96/328 kB | 0.1/1.1 MB | 43/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 96/328 kB | 0.1/1.1 MB | 47/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 96/328 kB | 0.1/1.1 MB | 47/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 96/328 kB | 0.1/1.1 MB | 47/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 96/328 kB | 0.1/1.1 MB | 47/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 96/328 kB | 0.1/1.1 MB | 47/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 96/328 kB | 0.1/1.1 MB | 47/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 96/328 kB | 0.1/1.1 MB | 52/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 96/328 kB | 0.1/1.1 MB | 52/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 96/328 kB | 0.1/1.1 MB | 52/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 100/328 kB | 0.1/1.1 MB | 52/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 100/328 kB | 0.1/1.1 MB | 52/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 100/328 kB | 0.1/1.1 MB | 52/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 100/328 kB | 0.1/1.1 MB | 52/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 100/328 kB | 0.1/1.1 MB | 52/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 100/328 kB | 0.1/1.1 MB | 56/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 100/328 kB | 0.1/1.1 MB | 56/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 100/328 kB | 0.1/1.1 MB | 56/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 100/328 kB | 0.1/1.1 MB | 56/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 104/328 kB | 0.1/1.1 MB | 56/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 104/328 kB | 0.1/1.1 MB | 56/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 104/328 kB | 0.1/1.1 MB | 56/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 104/328 kB | 0.1/1.1 MB | 56/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 104/328 kB | 0.1/1.1 MB | 60/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 104/328 kB | 0.1/1.1 MB | 60/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 104/328 kB | 0.1/1.1 MB | 60/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 104/328 kB | 0.1/1.1 MB | 60/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 109/328 kB | 0.1/1.1 MB | 60/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 109/328 kB | 0.1/1.1 MB | 60/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 109/328 kB | 0.1/1.1 MB | 64/674 kB | 0/1.4 MB | 0/2.0 MB
+Progress (5): 109/328 kB | 0.1/1.1 MB | 64/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 109/328 kB | 0.1/1.1 MB | 64/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 113/328 kB | 0.1/1.1 MB | 64/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 113/328 kB | 0.1/1.1 MB | 64/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 113/328 kB | 0.1/1.1 MB | 64/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 113/328 kB | 0.1/1.1 MB | 68/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 113/328 kB | 0.1/1.1 MB | 68/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 113/328 kB | 0.1/1.1 MB | 68/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 113/328 kB | 0.1/1.1 MB | 68/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 113/328 kB | 0.1/1.1 MB | 68/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 117/328 kB | 0.1/1.1 MB | 68/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 117/328 kB | 0.1/1.1 MB | 73/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 117/328 kB | 0.1/1.1 MB | 73/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 117/328 kB | 0.1/1.1 MB | 73/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 117/328 kB | 0.1/1.1 MB | 73/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 121/328 kB | 0.1/1.1 MB | 73/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 121/328 kB | 0.1/1.1 MB | 73/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 121/328 kB | 0.1/1.1 MB | 77/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 121/328 kB | 0.1/1.1 MB | 77/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 121/328 kB | 0.1/1.1 MB | 77/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 121/328 kB | 0.1/1.1 MB | 77/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 121/328 kB | 0.1/1.1 MB | 77/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 121/328 kB | 0.1/1.1 MB | 81/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 121/328 kB | 0.1/1.1 MB | 81/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 125/328 kB | 0.1/1.1 MB | 81/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 125/328 kB | 0.1/1.1 MB | 81/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 130/328 kB | 0.1/1.1 MB | 81/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 130/328 kB | 0.1/1.1 MB | 81/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 130/328 kB | 0.1/1.1 MB | 81/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 130/328 kB | 0.1/1.1 MB | 81/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 130/328 kB | 0.1/1.1 MB | 85/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 130/328 kB | 0.1/1.1 MB | 85/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 130/328 kB | 0.1/1.1 MB | 85/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 130/328 kB | 0.1/1.1 MB | 85/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 134/328 kB | 0.1/1.1 MB | 85/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 134/328 kB | 0.1/1.1 MB | 90/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 134/328 kB | 0.1/1.1 MB | 90/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 134/328 kB | 0.1/1.1 MB | 90/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 134/328 kB | 0.1/1.1 MB | 90/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 134/328 kB | 0.1/1.1 MB | 90/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 134/328 kB | 0.1/1.1 MB | 90/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 138/328 kB | 0.1/1.1 MB | 90/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 138/328 kB | 0.1/1.1 MB | 90/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 138/328 kB | 0.1/1.1 MB | 90/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 138/328 kB | 0.1/1.1 MB | 94/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 138/328 kB | 0.1/1.1 MB | 94/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 138/328 kB | 0.1/1.1 MB | 94/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 142/328 kB | 0.1/1.1 MB | 94/674 kB | 0.1/1.4 MB | 0/2.0 MB
+Progress (5): 142/328 kB | 0.1/1.1 MB | 94/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 142/328 kB | 0.1/1.1 MB | 94/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 142/328 kB | 0.1/1.1 MB | 94/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 147/328 kB | 0.1/1.1 MB | 94/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 147/328 kB | 0.1/1.1 MB | 94/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 147/328 kB | 0.1/1.1 MB | 94/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 147/328 kB | 0.1/1.1 MB | 94/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 147/328 kB | 0.1/1.1 MB | 98/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 147/328 kB | 0.1/1.1 MB | 98/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 151/328 kB | 0.1/1.1 MB | 98/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 151/328 kB | 0.1/1.1 MB | 98/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 151/328 kB | 0.1/1.1 MB | 98/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 151/328 kB | 0.1/1.1 MB | 98/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 151/328 kB | 0.1/1.1 MB | 102/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 155/328 kB | 0.1/1.1 MB | 102/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 155/328 kB | 0.1/1.1 MB | 102/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 155/328 kB | 0.1/1.1 MB | 102/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 155/328 kB | 0.1/1.1 MB | 107/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 156/328 kB | 0.1/1.1 MB | 107/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 156/328 kB | 0.1/1.1 MB | 107/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 156/328 kB | 0.1/1.1 MB | 107/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 156/328 kB | 0.1/1.1 MB | 107/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 160/328 kB | 0.1/1.1 MB | 107/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 160/328 kB | 0.1/1.1 MB | 111/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 160/328 kB | 0.1/1.1 MB | 111/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 160/328 kB | 0.1/1.1 MB | 115/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 160/328 kB | 0.1/1.1 MB | 115/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 164/328 kB | 0.1/1.1 MB | 115/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 164/328 kB | 0.1/1.1 MB | 119/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 164/328 kB | 0.1/1.1 MB | 119/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 164/328 kB | 0.1/1.1 MB | 119/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 168/328 kB | 0.1/1.1 MB | 119/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 168/328 kB | 0.1/1.1 MB | 123/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 168/328 kB | 0.1/1.1 MB | 123/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 168/328 kB | 0.1/1.1 MB | 123/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 173/328 kB | 0.1/1.1 MB | 123/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 173/328 kB | 0.1/1.1 MB | 128/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 173/328 kB | 0.1/1.1 MB | 128/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 173/328 kB | 0.1/1.1 MB | 128/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 173/328 kB | 0.1/1.1 MB | 128/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 173/328 kB | 0.1/1.1 MB | 132/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 177/328 kB | 0.1/1.1 MB | 132/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 177/328 kB | 0.1/1.1 MB | 132/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 177/328 kB | 0.1/1.1 MB | 132/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 177/328 kB | 0.1/1.1 MB | 136/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 177/328 kB | 0.2/1.1 MB | 136/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 177/328 kB | 0.2/1.1 MB | 136/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 181/328 kB | 0.2/1.1 MB | 136/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 181/328 kB | 0.2/1.1 MB | 140/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 181/328 kB | 0.2/1.1 MB | 140/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 185/328 kB | 0.2/1.1 MB | 140/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 185/328 kB | 0.2/1.1 MB | 140/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 185/328 kB | 0.2/1.1 MB | 145/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 185/328 kB | 0.2/1.1 MB | 145/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 185/328 kB | 0.2/1.1 MB | 147/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 189/328 kB | 0.2/1.1 MB | 147/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 189/328 kB | 0.2/1.1 MB | 147/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 189/328 kB | 0.2/1.1 MB | 147/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 189/328 kB | 0.2/1.1 MB | 151/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 194/328 kB | 0.2/1.1 MB | 151/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 194/328 kB | 0.2/1.1 MB | 151/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 194/328 kB | 0.2/1.1 MB | 151/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 194/328 kB | 0.2/1.1 MB | 151/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 194/328 kB | 0.2/1.1 MB | 151/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 198/328 kB | 0.2/1.1 MB | 151/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 198/328 kB | 0.2/1.1 MB | 151/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 202/328 kB | 0.2/1.1 MB | 151/674 kB | 0.1/1.4 MB | 0.1/2.0 MB
+Progress (5): 202/328 kB | 0.2/1.1 MB | 151/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 202/328 kB | 0.2/1.1 MB | 151/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 206/328 kB | 0.2/1.1 MB | 151/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 211/328 kB | 0.2/1.1 MB | 151/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 211/328 kB | 0.2/1.1 MB | 151/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 211/328 kB | 0.2/1.1 MB | 151/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 211/328 kB | 0.2/1.1 MB | 151/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 211/328 kB | 0.2/1.1 MB | 151/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 211/328 kB | 0.2/1.1 MB | 151/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 211/328 kB | 0.2/1.1 MB | 151/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 227/328 kB | 0.2/1.1 MB | 151/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 227/328 kB | 0.2/1.1 MB | 151/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 227/328 kB | 0.2/1.1 MB | 151/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 227/328 kB | 0.2/1.1 MB | 151/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 227/328 kB | 0.2/1.1 MB | 151/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 227/328 kB | 0.2/1.1 MB | 151/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 243/328 kB | 0.2/1.1 MB | 151/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 243/328 kB | 0.2/1.1 MB | 151/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 260/328 kB | 0.2/1.1 MB | 151/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 260/328 kB | 0.2/1.1 MB | 151/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 260/328 kB | 0.2/1.1 MB | 151/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 260/328 kB | 0.2/1.1 MB | 151/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 260/328 kB | 0.2/1.1 MB | 151/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 260/328 kB | 0.2/1.1 MB | 155/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 260/328 kB | 0.2/1.1 MB | 159/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 260/328 kB | 0.2/1.1 MB | 159/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 260/328 kB | 0.2/1.1 MB | 159/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 260/328 kB | 0.2/1.1 MB | 159/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 276/328 kB | 0.2/1.1 MB | 159/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 276/328 kB | 0.2/1.1 MB | 164/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 276/328 kB | 0.2/1.1 MB | 164/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 276/328 kB | 0.2/1.1 MB | 164/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 276/328 kB | 0.2/1.1 MB | 164/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 276/328 kB | 0.2/1.1 MB | 168/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 276/328 kB | 0.2/1.1 MB | 168/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 276/328 kB | 0.2/1.1 MB | 168/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 276/328 kB | 0.2/1.1 MB | 168/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 287/328 kB | 0.2/1.1 MB | 168/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 287/328 kB | 0.2/1.1 MB | 168/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 287/328 kB | 0.2/1.1 MB | 168/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 287/328 kB | 0.2/1.1 MB | 168/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 287/328 kB | 0.2/1.1 MB | 168/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 287/328 kB | 0.2/1.1 MB | 172/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 287/328 kB | 0.2/1.1 MB | 172/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 287/328 kB | 0.2/1.1 MB | 176/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 287/328 kB | 0.2/1.1 MB | 181/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 303/328 kB | 0.2/1.1 MB | 181/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 303/328 kB | 0.2/1.1 MB | 185/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 303/328 kB | 0.2/1.1 MB | 189/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 303/328 kB | 0.2/1.1 MB | 193/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 303/328 kB | 0.2/1.1 MB | 193/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 303/328 kB | 0.2/1.1 MB | 198/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 303/328 kB | 0.2/1.1 MB | 198/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 303/328 kB | 0.2/1.1 MB | 202/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 319/328 kB | 0.2/1.1 MB | 202/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 319/328 kB | 0.2/1.1 MB | 202/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 328 kB | 0.2/1.1 MB | 202/674 kB | 0.2/1.4 MB | 0.1/2.0 MB    
+Progress (5): 328 kB | 0.2/1.1 MB | 206/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 328 kB | 0.2/1.1 MB | 206/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 328 kB | 0.2/1.1 MB | 206/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 328 kB | 0.2/1.1 MB | 206/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 328 kB | 0.2/1.1 MB | 210/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 328 kB | 0.2/1.1 MB | 210/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 328 kB | 0.2/1.1 MB | 210/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 328 kB | 0.2/1.1 MB | 210/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 328 kB | 0.2/1.1 MB | 210/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 328 kB | 0.2/1.1 MB | 210/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 328 kB | 0.2/1.1 MB | 227/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 328 kB | 0.2/1.1 MB | 227/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 328 kB | 0.2/1.1 MB | 227/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 328 kB | 0.3/1.1 MB | 227/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 328 kB | 0.3/1.1 MB | 227/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 328 kB | 0.3/1.1 MB | 227/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 328 kB | 0.3/1.1 MB | 227/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 328 kB | 0.3/1.1 MB | 243/674 kB | 0.2/1.4 MB | 0.1/2.0 MB
+Progress (5): 328 kB | 0.3/1.1 MB | 243/674 kB | 0.2/1.4 MB | 0.2/2.0 MB
+Progress (5): 328 kB | 0.3/1.1 MB | 243/674 kB | 0.2/1.4 MB | 0.2/2.0 MB
+Progress (5): 328 kB | 0.3/1.1 MB | 243/674 kB | 0.2/1.4 MB | 0.2/2.0 MB
+Progress (5): 328 kB | 0.3/1.1 MB | 259/674 kB | 0.2/1.4 MB | 0.2/2.0 MB
+Progress (5): 328 kB | 0.3/1.1 MB | 259/674 kB | 0.2/1.4 MB | 0.2/2.0 MB
+Progress (5): 328 kB | 0.3/1.1 MB | 259/674 kB | 0.2/1.4 MB | 0.2/2.0 MB
+Progress (5): 328 kB | 0.3/1.1 MB | 259/674 kB | 0.2/1.4 MB | 0.2/2.0 MB
+                                                                        
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-buildpack-platform/4.0.2/spring-boot-buildpack-platform-4.0.2.jar (328 kB at 2.2 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/client5/httpclient5/5.5.2/httpclient5-5.5.2.jar
+Progress (4): 0.3/1.1 MB | 259/674 kB | 0.2/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.3/1.1 MB | 259/674 kB | 0.2/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.3/1.1 MB | 259/674 kB | 0.2/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.3/1.1 MB | 259/674 kB | 0.2/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.3/1.1 MB | 259/674 kB | 0.2/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.3/1.1 MB | 259/674 kB | 0.2/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.3/1.1 MB | 259/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.3/1.1 MB | 259/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.3/1.1 MB | 259/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.3/1.1 MB | 276/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.3/1.1 MB | 276/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.3/1.1 MB | 278/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.3/1.1 MB | 278/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.3/1.1 MB | 278/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.3/1.1 MB | 278/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.3/1.1 MB | 278/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.3/1.1 MB | 278/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.3/1.1 MB | 278/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.3/1.1 MB | 278/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.4/1.1 MB | 278/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.4/1.1 MB | 278/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.4/1.1 MB | 278/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.4/1.1 MB | 278/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.4/1.1 MB | 278/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.4/1.1 MB | 278/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.4/1.1 MB | 294/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.4/1.1 MB | 294/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.4/1.1 MB | 294/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.4/1.1 MB | 294/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.4/1.1 MB | 311/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.4/1.1 MB | 327/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.4/1.1 MB | 327/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.4/1.1 MB | 327/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.4/1.1 MB | 343/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.4/1.1 MB | 343/674 kB | 0.3/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.4/1.1 MB | 343/674 kB | 0.4/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.4/1.1 MB | 343/674 kB | 0.4/1.4 MB | 0.2/2.0 MB
+Progress (4): 0.4/1.1 MB | 343/674 kB | 0.4/1.4 MB | 0.3/2.0 MB
+Progress (4): 0.4/1.1 MB | 343/674 kB | 0.4/1.4 MB | 0.3/2.0 MB
+Progress (4): 0.4/1.1 MB | 343/674 kB | 0.4/1.4 MB | 0.3/2.0 MB
+Progress (4): 0.4/1.1 MB | 360/674 kB | 0.4/1.4 MB | 0.3/2.0 MB
+Progress (4): 0.4/1.1 MB | 376/674 kB | 0.4/1.4 MB | 0.3/2.0 MB
+Progress (4): 0.4/1.1 MB | 376/674 kB | 0.4/1.4 MB | 0.3/2.0 MB
+Progress (4): 0.4/1.1 MB | 393/674 kB | 0.4/1.4 MB | 0.3/2.0 MB
+Progress (4): 0.4/1.1 MB | 393/674 kB | 0.4/1.4 MB | 0.3/2.0 MB
+Progress (4): 0.4/1.1 MB | 393/674 kB | 0.4/1.4 MB | 0.3/2.0 MB
+Progress (4): 0.4/1.1 MB | 409/674 kB | 0.4/1.4 MB | 0.3/2.0 MB
+Progress (4): 0.4/1.1 MB | 409/674 kB | 0.4/1.4 MB | 0.3/2.0 MB
+Progress (4): 0.4/1.1 MB | 425/674 kB | 0.4/1.4 MB | 0.3/2.0 MB
+Progress (4): 0.4/1.1 MB | 425/674 kB | 0.4/1.4 MB | 0.3/2.0 MB
+Progress (4): 0.4/1.1 MB | 425/674 kB | 0.4/1.4 MB | 0.3/2.0 MB
+Progress (4): 0.4/1.1 MB | 425/674 kB | 0.4/1.4 MB | 0.3/2.0 MB
+Progress (4): 0.4/1.1 MB | 425/674 kB | 0.4/1.4 MB | 0.3/2.0 MB
+Progress (4): 0.4/1.1 MB | 425/674 kB | 0.4/1.4 MB | 0.3/2.0 MB
+Progress (4): 0.5/1.1 MB | 425/674 kB | 0.4/1.4 MB | 0.3/2.0 MB
+Progress (4): 0.5/1.1 MB | 425/674 kB | 0.4/1.4 MB | 0.3/2.0 MB
+Progress (4): 0.5/1.1 MB | 425/674 kB | 0.4/1.4 MB | 0.3/2.0 MB
+Progress (5): 0.5/1.1 MB | 425/674 kB | 0.4/1.4 MB | 0.3/2.0 MB | 7.7/961 kB
+Progress (5): 0.5/1.1 MB | 425/674 kB | 0.4/1.4 MB | 0.3/2.0 MB | 16/961 kB 
+Progress (5): 0.5/1.1 MB | 425/674 kB | 0.4/1.4 MB | 0.3/2.0 MB | 32/961 kB
+Progress (5): 0.5/1.1 MB | 425/674 kB | 0.4/1.4 MB | 0.3/2.0 MB | 48/961 kB
+Progress (5): 0.5/1.1 MB | 425/674 kB | 0.4/1.4 MB | 0.3/2.0 MB | 49/961 kB
+Progress (5): 0.5/1.1 MB | 425/674 kB | 0.4/1.4 MB | 0.3/2.0 MB | 66/961 kB
+Progress (5): 0.5/1.1 MB | 425/674 kB | 0.5/1.4 MB | 0.3/2.0 MB | 66/961 kB
+Progress (5): 0.5/1.1 MB | 425/674 kB | 0.5/1.4 MB | 0.3/2.0 MB | 66/961 kB
+Progress (5): 0.5/1.1 MB | 425/674 kB | 0.5/1.4 MB | 0.3/2.0 MB | 82/961 kB
+Progress (5): 0.5/1.1 MB | 425/674 kB | 0.5/1.4 MB | 0.3/2.0 MB | 82/961 kB
+Progress (5): 0.5/1.1 MB | 442/674 kB | 0.5/1.4 MB | 0.3/2.0 MB | 82/961 kB
+Progress (5): 0.5/1.1 MB | 442/674 kB | 0.5/1.4 MB | 0.3/2.0 MB | 98/961 kB
+Progress (5): 0.5/1.1 MB | 442/674 kB | 0.5/1.4 MB | 0.3/2.0 MB | 98/961 kB
+Progress (5): 0.5/1.1 MB | 442/674 kB | 0.5/1.4 MB | 0.3/2.0 MB | 98/961 kB
+Progress (5): 0.5/1.1 MB | 442/674 kB | 0.5/1.4 MB | 0.3/2.0 MB | 98/961 kB
+Progress (5): 0.5/1.1 MB | 442/674 kB | 0.5/1.4 MB | 0.3/2.0 MB | 115/961 kB
+Progress (5): 0.5/1.1 MB | 442/674 kB | 0.5/1.4 MB | 0.3/2.0 MB | 115/961 kB
+Progress (5): 0.5/1.1 MB | 442/674 kB | 0.5/1.4 MB | 0.3/2.0 MB | 131/961 kB
+Progress (5): 0.5/1.1 MB | 442/674 kB | 0.5/1.4 MB | 0.3/2.0 MB | 147/961 kB
+Progress (5): 0.6/1.1 MB | 442/674 kB | 0.5/1.4 MB | 0.3/2.0 MB | 147/961 kB
+Progress (5): 0.6/1.1 MB | 442/674 kB | 0.5/1.4 MB | 0.3/2.0 MB | 164/961 kB
+Progress (5): 0.6/1.1 MB | 458/674 kB | 0.5/1.4 MB | 0.3/2.0 MB | 164/961 kB
+Progress (5): 0.6/1.1 MB | 458/674 kB | 0.5/1.4 MB | 0.3/2.0 MB | 164/961 kB
+Progress (5): 0.6/1.1 MB | 458/674 kB | 0.5/1.4 MB | 0.3/2.0 MB | 164/961 kB
+Progress (5): 0.6/1.1 MB | 458/674 kB | 0.5/1.4 MB | 0.4/2.0 MB | 164/961 kB
+Progress (5): 0.6/1.1 MB | 474/674 kB | 0.5/1.4 MB | 0.4/2.0 MB | 164/961 kB
+Progress (5): 0.6/1.1 MB | 491/674 kB | 0.5/1.4 MB | 0.4/2.0 MB | 164/961 kB
+Progress (5): 0.6/1.1 MB | 491/674 kB | 0.5/1.4 MB | 0.4/2.0 MB | 164/961 kB
+Progress (5): 0.6/1.1 MB | 491/674 kB | 0.5/1.4 MB | 0.4/2.0 MB | 164/961 kB
+Progress (5): 0.6/1.1 MB | 507/674 kB | 0.5/1.4 MB | 0.4/2.0 MB | 164/961 kB
+Progress (5): 0.6/1.1 MB | 507/674 kB | 0.5/1.4 MB | 0.4/2.0 MB | 164/961 kB
+Progress (5): 0.6/1.1 MB | 507/674 kB | 0.5/1.4 MB | 0.4/2.0 MB | 164/961 kB
+Progress (5): 0.6/1.1 MB | 524/674 kB | 0.5/1.4 MB | 0.4/2.0 MB | 164/961 kB
+Progress (5): 0.6/1.1 MB | 524/674 kB | 0.5/1.4 MB | 0.4/2.0 MB | 164/961 kB
+Progress (5): 0.6/1.1 MB | 524/674 kB | 0.5/1.4 MB | 0.4/2.0 MB | 164/961 kB
+Progress (5): 0.6/1.1 MB | 524/674 kB | 0.5/1.4 MB | 0.4/2.0 MB | 164/961 kB
+Progress (5): 0.6/1.1 MB | 540/674 kB | 0.5/1.4 MB | 0.4/2.0 MB | 164/961 kB
+Progress (5): 0.6/1.1 MB | 540/674 kB | 0.5/1.4 MB | 0.5/2.0 MB | 164/961 kB
+Progress (5): 0.6/1.1 MB | 556/674 kB | 0.5/1.4 MB | 0.5/2.0 MB | 164/961 kB
+Progress (5): 0.6/1.1 MB | 573/674 kB | 0.5/1.4 MB | 0.5/2.0 MB | 164/961 kB
+Progress (5): 0.6/1.1 MB | 573/674 kB | 0.5/1.4 MB | 0.5/2.0 MB | 164/961 kB
+Progress (5): 0.6/1.1 MB | 573/674 kB | 0.5/1.4 MB | 0.5/2.0 MB | 164/961 kB
+Progress (5): 0.6/1.1 MB | 573/674 kB | 0.5/1.4 MB | 0.5/2.0 MB | 164/961 kB
+Progress (5): 0.6/1.1 MB | 573/674 kB | 0.5/1.4 MB | 0.5/2.0 MB | 164/961 kB
+Progress (5): 0.6/1.1 MB | 573/674 kB | 0.5/1.4 MB | 0.5/2.0 MB | 180/961 kB
+Progress (5): 0.6/1.1 MB | 573/674 kB | 0.5/1.4 MB | 0.5/2.0 MB | 180/961 kB
+Progress (5): 0.6/1.1 MB | 573/674 kB | 0.5/1.4 MB | 0.5/2.0 MB | 180/961 kB
+Progress (5): 0.6/1.1 MB | 573/674 kB | 0.5/1.4 MB | 0.5/2.0 MB | 197/961 kB
+Progress (5): 0.6/1.1 MB | 573/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 197/961 kB
+Progress (5): 0.6/1.1 MB | 573/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 213/961 kB
+Progress (5): 0.6/1.1 MB | 573/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 229/961 kB
+Progress (5): 0.6/1.1 MB | 573/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 246/961 kB
+Progress (5): 0.7/1.1 MB | 573/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 246/961 kB
+Progress (5): 0.7/1.1 MB | 589/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 246/961 kB
+Progress (5): 0.7/1.1 MB | 589/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 262/961 kB
+Progress (5): 0.7/1.1 MB | 606/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 262/961 kB
+Progress (5): 0.7/1.1 MB | 606/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 262/961 kB
+Progress (5): 0.7/1.1 MB | 606/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 262/961 kB
+Progress (5): 0.7/1.1 MB | 606/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 262/961 kB
+Progress (5): 0.7/1.1 MB | 606/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 279/961 kB
+Progress (5): 0.7/1.1 MB | 606/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 295/961 kB
+Progress (5): 0.7/1.1 MB | 606/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 295/961 kB
+Progress (5): 0.7/1.1 MB | 622/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 295/961 kB
+Progress (5): 0.7/1.1 MB | 622/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 295/961 kB
+Progress (5): 0.7/1.1 MB | 622/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 311/961 kB
+Progress (5): 0.7/1.1 MB | 622/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 328/961 kB
+Progress (5): 0.7/1.1 MB | 622/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 328/961 kB
+Progress (5): 0.7/1.1 MB | 622/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 328/961 kB
+Progress (5): 0.7/1.1 MB | 638/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 328/961 kB
+Progress (5): 0.7/1.1 MB | 638/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 328/961 kB
+Progress (5): 0.7/1.1 MB | 638/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 328/961 kB
+Progress (5): 0.7/1.1 MB | 655/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 328/961 kB
+Progress (5): 0.7/1.1 MB | 655/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 328/961 kB
+Progress (5): 0.7/1.1 MB | 655/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 328/961 kB
+Progress (5): 0.7/1.1 MB | 655/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 328/961 kB
+Progress (5): 0.7/1.1 MB | 671/674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 328/961 kB
+Progress (5): 0.7/1.1 MB | 674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 328/961 kB    
+Progress (5): 0.7/1.1 MB | 674 kB | 0.6/1.4 MB | 0.5/2.0 MB | 328/961 kB
+Progress (5): 0.7/1.1 MB | 674 kB | 0.6/1.4 MB | 0.6/2.0 MB | 328/961 kB
+Progress (5): 0.7/1.1 MB | 674 kB | 0.6/1.4 MB | 0.6/2.0 MB | 328/961 kB
+Progress (5): 0.7/1.1 MB | 674 kB | 0.6/1.4 MB | 0.6/2.0 MB | 328/961 kB
+                                                                        
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.16.0/commons-lang3-3.16.0.jar (674 kB at 2.2 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5/5.3.6/httpcore5-5.3.6.jar
+Progress (4): 0.7/1.1 MB | 0.6/1.4 MB | 0.6/2.0 MB | 328/961 kB
+Progress (4): 0.7/1.1 MB | 0.7/1.4 MB | 0.6/2.0 MB | 328/961 kB
+Progress (4): 0.7/1.1 MB | 0.7/1.4 MB | 0.6/2.0 MB | 328/961 kB
+Progress (4): 0.7/1.1 MB | 0.7/1.4 MB | 0.6/2.0 MB | 328/961 kB
+Progress (4): 0.7/1.1 MB | 0.7/1.4 MB | 0.6/2.0 MB | 328/961 kB
+Progress (4): 0.8/1.1 MB | 0.7/1.4 MB | 0.6/2.0 MB | 328/961 kB
+Progress (4): 0.8/1.1 MB | 0.7/1.4 MB | 0.6/2.0 MB | 344/961 kB
+Progress (4): 0.8/1.1 MB | 0.7/1.4 MB | 0.6/2.0 MB | 344/961 kB
+Progress (4): 0.8/1.1 MB | 0.7/1.4 MB | 0.6/2.0 MB | 344/961 kB
+Progress (4): 0.8/1.1 MB | 0.7/1.4 MB | 0.6/2.0 MB | 344/961 kB
+Progress (4): 0.8/1.1 MB | 0.7/1.4 MB | 0.6/2.0 MB | 344/961 kB
+Progress (4): 0.8/1.1 MB | 0.7/1.4 MB | 0.6/2.0 MB | 344/961 kB
+Progress (4): 0.8/1.1 MB | 0.7/1.4 MB | 0.6/2.0 MB | 344/961 kB
+Progress (4): 0.8/1.1 MB | 0.7/1.4 MB | 0.6/2.0 MB | 360/961 kB
+Progress (4): 0.8/1.1 MB | 0.7/1.4 MB | 0.6/2.0 MB | 360/961 kB
+Progress (4): 0.8/1.1 MB | 0.7/1.4 MB | 0.6/2.0 MB | 360/961 kB
+Progress (4): 0.8/1.1 MB | 0.7/1.4 MB | 0.6/2.0 MB | 360/961 kB
+Progress (4): 0.8/1.1 MB | 0.7/1.4 MB | 0.6/2.0 MB | 360/961 kB
+Progress (4): 0.9/1.1 MB | 0.7/1.4 MB | 0.6/2.0 MB | 360/961 kB
+Progress (4): 0.9/1.1 MB | 0.7/1.4 MB | 0.6/2.0 MB | 360/961 kB
+Progress (4): 0.9/1.1 MB | 0.7/1.4 MB | 0.6/2.0 MB | 377/961 kB
+Progress (4): 0.9/1.1 MB | 0.7/1.4 MB | 0.6/2.0 MB | 377/961 kB
+Progress (4): 0.9/1.1 MB | 0.7/1.4 MB | 0.7/2.0 MB | 377/961 kB
+Progress (4): 0.9/1.1 MB | 0.7/1.4 MB | 0.7/2.0 MB | 393/961 kB
+Progress (4): 0.9/1.1 MB | 0.7/1.4 MB | 0.7/2.0 MB | 393/961 kB
+Progress (4): 0.9/1.1 MB | 0.7/1.4 MB | 0.7/2.0 MB | 410/961 kB
+Progress (4): 0.9/1.1 MB | 0.7/1.4 MB | 0.7/2.0 MB | 410/961 kB
+Progress (4): 0.9/1.1 MB | 0.7/1.4 MB | 0.7/2.0 MB | 426/961 kB
+Progress (4): 0.9/1.1 MB | 0.7/1.4 MB | 0.7/2.0 MB | 426/961 kB
+Progress (4): 0.9/1.1 MB | 0.7/1.4 MB | 0.7/2.0 MB | 426/961 kB
+Progress (4): 0.9/1.1 MB | 0.8/1.4 MB | 0.7/2.0 MB | 426/961 kB
+Progress (4): 0.9/1.1 MB | 0.8/1.4 MB | 0.7/2.0 MB | 426/961 kB
+Progress (4): 0.9/1.1 MB | 0.8/1.4 MB | 0.7/2.0 MB | 442/961 kB
+Progress (4): 0.9/1.1 MB | 0.8/1.4 MB | 0.7/2.0 MB | 442/961 kB
+Progress (4): 0.9/1.1 MB | 0.8/1.4 MB | 0.7/2.0 MB | 442/961 kB
+Progress (4): 0.9/1.1 MB | 0.8/1.4 MB | 0.7/2.0 MB | 442/961 kB
+Progress (4): 0.9/1.1 MB | 0.8/1.4 MB | 0.7/2.0 MB | 459/961 kB
+Progress (4): 0.9/1.1 MB | 0.8/1.4 MB | 0.7/2.0 MB | 459/961 kB
+Progress (4): 0.9/1.1 MB | 0.8/1.4 MB | 0.7/2.0 MB | 475/961 kB
+Progress (4): 0.9/1.1 MB | 0.8/1.4 MB | 0.8/2.0 MB | 475/961 kB
+Progress (4): 0.9/1.1 MB | 0.8/1.4 MB | 0.8/2.0 MB | 475/961 kB
+Progress (4): 0.9/1.1 MB | 0.8/1.4 MB | 0.8/2.0 MB | 475/961 kB
+Progress (4): 0.9/1.1 MB | 0.8/1.4 MB | 0.8/2.0 MB | 475/961 kB
+Progress (4): 0.9/1.1 MB | 0.8/1.4 MB | 0.8/2.0 MB | 475/961 kB
+Progress (4): 0.9/1.1 MB | 0.8/1.4 MB | 0.8/2.0 MB | 492/961 kB
+Progress (4): 0.9/1.1 MB | 0.8/1.4 MB | 0.8/2.0 MB | 492/961 kB
+Progress (4): 1.0/1.1 MB | 0.8/1.4 MB | 0.8/2.0 MB | 492/961 kB
+Progress (4): 1.0/1.1 MB | 0.8/1.4 MB | 0.8/2.0 MB | 492/961 kB
+Progress (4): 1.0/1.1 MB | 0.8/1.4 MB | 0.8/2.0 MB | 492/961 kB
+Progress (4): 1.0/1.1 MB | 0.8/1.4 MB | 0.8/2.0 MB | 508/961 kB
+Progress (4): 1.0/1.1 MB | 0.8/1.4 MB | 0.8/2.0 MB | 508/961 kB
+Progress (4): 1.0/1.1 MB | 0.8/1.4 MB | 0.8/2.0 MB | 508/961 kB
+Progress (4): 1.0/1.1 MB | 0.8/1.4 MB | 0.8/2.0 MB | 524/961 kB
+Progress (4): 1.0/1.1 MB | 0.8/1.4 MB | 0.8/2.0 MB | 524/961 kB
+Progress (4): 1.0/1.1 MB | 0.8/1.4 MB | 0.8/2.0 MB | 524/961 kB
+Progress (4): 1.0/1.1 MB | 0.8/1.4 MB | 0.8/2.0 MB | 541/961 kB
+Progress (5): 1.0/1.1 MB | 0.8/1.4 MB | 0.8/2.0 MB | 541/961 kB | 7.7/909 kB
+Progress (5): 1.0/1.1 MB | 0.8/1.4 MB | 0.8/2.0 MB | 541/961 kB | 16/909 kB 
+Progress (5): 1.0/1.1 MB | 0.8/1.4 MB | 0.8/2.0 MB | 541/961 kB | 32/909 kB
+Progress (5): 1.0/1.1 MB | 0.8/1.4 MB | 0.8/2.0 MB | 541/961 kB | 32/909 kB
+Progress (5): 1.0/1.1 MB | 0.8/1.4 MB | 0.8/2.0 MB | 557/961 kB | 32/909 kB
+Progress (5): 1.0/1.1 MB | 0.9/1.4 MB | 0.8/2.0 MB | 557/961 kB | 32/909 kB
+Progress (5): 1.0/1.1 MB | 0.9/1.4 MB | 0.8/2.0 MB | 557/961 kB | 48/909 kB
+Progress (5): 1.0/1.1 MB | 0.9/1.4 MB | 0.8/2.0 MB | 557/961 kB | 65/909 kB
+Progress (5): 1.0/1.1 MB | 0.9/1.4 MB | 0.8/2.0 MB | 557/961 kB | 81/909 kB
+Progress (5): 1.0/1.1 MB | 0.9/1.4 MB | 0.8/2.0 MB | 573/961 kB | 81/909 kB
+Progress (5): 1.0/1.1 MB | 0.9/1.4 MB | 0.8/2.0 MB | 573/961 kB | 98/909 kB
+Progress (5): 1.0/1.1 MB | 0.9/1.4 MB | 0.8/2.0 MB | 573/961 kB | 114/909 kB
+Progress (5): 1.0/1.1 MB | 0.9/1.4 MB | 0.8/2.0 MB | 573/961 kB | 114/909 kB
+Progress (5): 1.0/1.1 MB | 0.9/1.4 MB | 0.8/2.0 MB | 573/961 kB | 114/909 kB
+Progress (5): 1.0/1.1 MB | 0.9/1.4 MB | 0.8/2.0 MB | 590/961 kB | 114/909 kB
+Progress (5): 1.0/1.1 MB | 0.9/1.4 MB | 0.8/2.0 MB | 590/961 kB | 130/909 kB
+Progress (5): 1.0/1.1 MB | 0.9/1.4 MB | 0.8/2.0 MB | 590/961 kB | 147/909 kB
+Progress (5): 1.0/1.1 MB | 0.9/1.4 MB | 0.8/2.0 MB | 590/961 kB | 147/909 kB
+Progress (5): 1.0/1.1 MB | 0.9/1.4 MB | 0.8/2.0 MB | 590/961 kB | 163/909 kB
+Progress (5): 1.0/1.1 MB | 0.9/1.4 MB | 0.8/2.0 MB | 590/961 kB | 163/909 kB
+Progress (5): 1.0/1.1 MB | 0.9/1.4 MB | 0.8/2.0 MB | 606/961 kB | 163/909 kB
+Progress (5): 1.0/1.1 MB | 0.9/1.4 MB | 0.8/2.0 MB | 606/961 kB | 163/909 kB
+Progress (5): 1.0/1.1 MB | 0.9/1.4 MB | 0.8/2.0 MB | 623/961 kB | 163/909 kB
+Progress (5): 1.0/1.1 MB | 0.9/1.4 MB | 0.8/2.0 MB | 623/961 kB | 163/909 kB
+Progress (5): 1.0/1.1 MB | 0.9/1.4 MB | 0.8/2.0 MB | 623/961 kB | 163/909 kB
+Progress (5): 1.0/1.1 MB | 0.9/1.4 MB | 0.8/2.0 MB | 623/961 kB | 163/909 kB
+Progress (5): 1.0/1.1 MB | 0.9/1.4 MB | 0.8/2.0 MB | 639/961 kB | 163/909 kB
+Progress (5): 1.0/1.1 MB | 0.9/1.4 MB | 0.8/2.0 MB | 639/961 kB | 163/909 kB
+Progress (5): 1.0/1.1 MB | 0.9/1.4 MB | 0.8/2.0 MB | 655/961 kB | 163/909 kB
+Progress (5): 1.0/1.1 MB | 1.0/1.4 MB | 0.8/2.0 MB | 655/961 kB | 163/909 kB
+Progress (5): 1.1/1.1 MB | 1.0/1.4 MB | 0.8/2.0 MB | 655/961 kB | 163/909 kB
+Progress (5): 1.1/1.1 MB | 1.0/1.4 MB | 0.8/2.0 MB | 672/961 kB | 163/909 kB
+Progress (5): 1.1/1.1 MB | 1.0/1.4 MB | 0.9/2.0 MB | 672/961 kB | 163/909 kB
+Progress (5): 1.1/1.1 MB | 1.0/1.4 MB | 0.9/2.0 MB | 688/961 kB | 163/909 kB
+Progress (5): 1.1/1.1 MB | 1.0/1.4 MB | 0.9/2.0 MB | 688/961 kB | 163/909 kB
+Progress (5): 1.1/1.1 MB | 1.0/1.4 MB | 0.9/2.0 MB | 688/961 kB | 163/909 kB
+Progress (5): 1.1/1.1 MB | 1.0/1.4 MB | 0.9/2.0 MB | 688/961 kB | 179/909 kB
+Progress (5): 1.1/1.1 MB | 1.0/1.4 MB | 0.9/2.0 MB | 688/961 kB | 179/909 kB
+Progress (5): 1.1/1.1 MB | 1.0/1.4 MB | 0.9/2.0 MB | 705/961 kB | 179/909 kB
+Progress (5): 1.1/1.1 MB | 1.0/1.4 MB | 0.9/2.0 MB | 705/961 kB | 179/909 kB
+Progress (5): 1.1/1.1 MB | 1.0/1.4 MB | 0.9/2.0 MB | 705/961 kB | 196/909 kB
+Progress (5): 1.1/1.1 MB | 1.0/1.4 MB | 0.9/2.0 MB | 705/961 kB | 196/909 kB
+Progress (5): 1.1/1.1 MB | 1.0/1.4 MB | 0.9/2.0 MB | 705/961 kB | 212/909 kB
+Progress (5): 1.1 MB | 1.0/1.4 MB | 0.9/2.0 MB | 705/961 kB | 212/909 kB    
+Progress (5): 1.1 MB | 1.0/1.4 MB | 0.9/2.0 MB | 705/961 kB | 212/909 kB
+Progress (5): 1.1 MB | 1.0/1.4 MB | 0.9/2.0 MB | 721/961 kB | 212/909 kB
+Progress (5): 1.1 MB | 1.0/1.4 MB | 0.9/2.0 MB | 721/961 kB | 212/909 kB
+Progress (5): 1.1 MB | 1.0/1.4 MB | 0.9/2.0 MB | 721/961 kB | 229/909 kB
+Progress (5): 1.1 MB | 1.0/1.4 MB | 0.9/2.0 MB | 721/961 kB | 245/909 kB
+Progress (5): 1.1 MB | 1.0/1.4 MB | 0.9/2.0 MB | 721/961 kB | 245/909 kB
+Progress (5): 1.1 MB | 1.0/1.4 MB | 0.9/2.0 MB | 721/961 kB | 261/909 kB
+Progress (5): 1.1 MB | 1.0/1.4 MB | 0.9/2.0 MB | 737/961 kB | 261/909 kB
+                                                                        
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.27.1/commons-compress-1.27.1.jar (1.1 MB at 2.5 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5-h2/5.3.6/httpcore5-h2-5.3.6.jar
+Progress (4): 1.0/1.4 MB | 0.9/2.0 MB | 737/961 kB | 261/909 kB
+Progress (4): 1.0/1.4 MB | 0.9/2.0 MB | 754/961 kB | 261/909 kB
+Progress (4): 1.0/1.4 MB | 0.9/2.0 MB | 754/961 kB | 278/909 kB
+Progress (4): 1.0/1.4 MB | 0.9/2.0 MB | 754/961 kB | 294/909 kB
+Progress (4): 1.0/1.4 MB | 0.9/2.0 MB | 754/961 kB | 294/909 kB
+Progress (4): 1.0/1.4 MB | 0.9/2.0 MB | 754/961 kB | 311/909 kB
+Progress (4): 1.0/1.4 MB | 0.9/2.0 MB | 754/961 kB | 311/909 kB
+Progress (4): 1.0/1.4 MB | 0.9/2.0 MB | 754/961 kB | 327/909 kB
+Progress (4): 1.0/1.4 MB | 0.9/2.0 MB | 770/961 kB | 327/909 kB
+Progress (4): 1.1/1.4 MB | 0.9/2.0 MB | 770/961 kB | 327/909 kB
+Progress (4): 1.1/1.4 MB | 0.9/2.0 MB | 786/961 kB | 327/909 kB
+Progress (4): 1.1/1.4 MB | 0.9/2.0 MB | 786/961 kB | 327/909 kB
+Progress (4): 1.1/1.4 MB | 1.0/2.0 MB | 786/961 kB | 327/909 kB
+Progress (4): 1.1/1.4 MB | 1.0/2.0 MB | 786/961 kB | 327/909 kB
+Progress (4): 1.1/1.4 MB | 1.0/2.0 MB | 803/961 kB | 327/909 kB
+Progress (4): 1.1/1.4 MB | 1.0/2.0 MB | 803/961 kB | 327/909 kB
+Progress (4): 1.1/1.4 MB | 1.0/2.0 MB | 803/961 kB | 327/909 kB
+Progress (4): 1.1/1.4 MB | 1.0/2.0 MB | 819/961 kB | 327/909 kB
+Progress (4): 1.1/1.4 MB | 1.0/2.0 MB | 819/961 kB | 327/909 kB
+Progress (4): 1.1/1.4 MB | 1.0/2.0 MB | 819/961 kB | 327/909 kB
+Progress (4): 1.1/1.4 MB | 1.0/2.0 MB | 836/961 kB | 327/909 kB
+Progress (4): 1.1/1.4 MB | 1.0/2.0 MB | 836/961 kB | 327/909 kB
+Progress (4): 1.1/1.4 MB | 1.0/2.0 MB | 836/961 kB | 327/909 kB
+Progress (4): 1.1/1.4 MB | 1.0/2.0 MB | 836/961 kB | 327/909 kB
+Progress (4): 1.1/1.4 MB | 1.0/2.0 MB | 852/961 kB | 327/909 kB
+Progress (4): 1.1/1.4 MB | 1.0/2.0 MB | 868/961 kB | 327/909 kB
+Progress (4): 1.1/1.4 MB | 1.0/2.0 MB | 868/961 kB | 343/909 kB
+Progress (4): 1.1/1.4 MB | 1.0/2.0 MB | 868/961 kB | 343/909 kB
+Progress (4): 1.1/1.4 MB | 1.0/2.0 MB | 885/961 kB | 343/909 kB
+Progress (4): 1.2/1.4 MB | 1.0/2.0 MB | 885/961 kB | 343/909 kB
+Progress (4): 1.2/1.4 MB | 1.0/2.0 MB | 885/961 kB | 343/909 kB
+Progress (4): 1.2/1.4 MB | 1.0/2.0 MB | 885/961 kB | 343/909 kB
+Progress (4): 1.2/1.4 MB | 1.0/2.0 MB | 901/961 kB | 343/909 kB
+Progress (4): 1.2/1.4 MB | 1.1/2.0 MB | 901/961 kB | 343/909 kB
+Progress (4): 1.2/1.4 MB | 1.1/2.0 MB | 901/961 kB | 360/909 kB
+Progress (4): 1.2/1.4 MB | 1.1/2.0 MB | 901/961 kB | 360/909 kB
+Progress (4): 1.2/1.4 MB | 1.1/2.0 MB | 918/961 kB | 360/909 kB
+Progress (4): 1.2/1.4 MB | 1.1/2.0 MB | 918/961 kB | 360/909 kB
+Progress (4): 1.2/1.4 MB | 1.1/2.0 MB | 918/961 kB | 360/909 kB
+Progress (4): 1.2/1.4 MB | 1.1/2.0 MB | 934/961 kB | 360/909 kB
+Progress (4): 1.2/1.4 MB | 1.1/2.0 MB | 934/961 kB | 360/909 kB
+Progress (4): 1.2/1.4 MB | 1.1/2.0 MB | 950/961 kB | 360/909 kB
+Progress (4): 1.2/1.4 MB | 1.1/2.0 MB | 950/961 kB | 360/909 kB
+Progress (4): 1.2/1.4 MB | 1.1/2.0 MB | 950/961 kB | 376/909 kB
+Progress (4): 1.2/1.4 MB | 1.1/2.0 MB | 961 kB | 376/909 kB    
+Progress (4): 1.2/1.4 MB | 1.1/2.0 MB | 961 kB | 392/909 kB
+Progress (4): 1.2/1.4 MB | 1.1/2.0 MB | 961 kB | 392/909 kB
+Progress (4): 1.2/1.4 MB | 1.1/2.0 MB | 961 kB | 392/909 kB
+Progress (4): 1.2/1.4 MB | 1.1/2.0 MB | 961 kB | 409/909 kB
+                                                           
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/client5/httpclient5/5.5.2/httpclient5-5.5.2.jar (961 kB at 1.9 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/tomlj/tomlj/1.0.0/tomlj-1.0.0.jar
+Progress (3): 1.2/1.4 MB | 1.1/2.0 MB | 409/909 kB
+Progress (3): 1.2/1.4 MB | 1.1/2.0 MB | 409/909 kB
+Progress (3): 1.2/1.4 MB | 1.1/2.0 MB | 425/909 kB
+Progress (3): 1.3/1.4 MB | 1.1/2.0 MB | 425/909 kB
+Progress (4): 1.3/1.4 MB | 1.1/2.0 MB | 425/909 kB | 7.7/243 kB
+Progress (4): 1.3/1.4 MB | 1.1/2.0 MB | 425/909 kB | 16/243 kB 
+Progress (4): 1.3/1.4 MB | 1.1/2.0 MB | 425/909 kB | 25/243 kB
+Progress (4): 1.3/1.4 MB | 1.1/2.0 MB | 425/909 kB | 25/243 kB
+Progress (4): 1.3/1.4 MB | 1.2/2.0 MB | 425/909 kB | 25/243 kB
+Progress (4): 1.3/1.4 MB | 1.2/2.0 MB | 442/909 kB | 25/243 kB
+Progress (4): 1.3/1.4 MB | 1.2/2.0 MB | 442/909 kB | 41/243 kB
+Progress (4): 1.3/1.4 MB | 1.2/2.0 MB | 442/909 kB | 41/243 kB
+Progress (4): 1.3/1.4 MB | 1.2/2.0 MB | 442/909 kB | 41/243 kB
+Progress (4): 1.3/1.4 MB | 1.2/2.0 MB | 458/909 kB | 41/243 kB
+Progress (4): 1.3/1.4 MB | 1.2/2.0 MB | 458/909 kB | 57/243 kB
+Progress (4): 1.3/1.4 MB | 1.2/2.0 MB | 458/909 kB | 57/243 kB
+Progress (4): 1.3/1.4 MB | 1.2/2.0 MB | 458/909 kB | 57/243 kB
+Progress (4): 1.3/1.4 MB | 1.2/2.0 MB | 474/909 kB | 57/243 kB
+Progress (4): 1.3/1.4 MB | 1.2/2.0 MB | 474/909 kB | 74/243 kB
+Progress (4): 1.3/1.4 MB | 1.2/2.0 MB | 491/909 kB | 74/243 kB
+Progress (4): 1.3/1.4 MB | 1.2/2.0 MB | 491/909 kB | 90/243 kB
+Progress (4): 1.3/1.4 MB | 1.2/2.0 MB | 491/909 kB | 90/243 kB
+Progress (4): 1.3/1.4 MB | 1.2/2.0 MB | 491/909 kB | 90/243 kB
+Progress (4): 1.3/1.4 MB | 1.2/2.0 MB | 507/909 kB | 90/243 kB
+Progress (4): 1.3/1.4 MB | 1.2/2.0 MB | 507/909 kB | 90/243 kB
+Progress (4): 1.3/1.4 MB | 1.2/2.0 MB | 507/909 kB | 90/243 kB
+Progress (4): 1.3/1.4 MB | 1.2/2.0 MB | 507/909 kB | 106/243 kB
+Progress (4): 1.3/1.4 MB | 1.2/2.0 MB | 524/909 kB | 106/243 kB
+Progress (4): 1.4/1.4 MB | 1.2/2.0 MB | 524/909 kB | 106/243 kB
+Progress (4): 1.4/1.4 MB | 1.2/2.0 MB | 524/909 kB | 106/243 kB
+Progress (4): 1.4/1.4 MB | 1.2/2.0 MB | 540/909 kB | 106/243 kB
+Progress (4): 1.4/1.4 MB | 1.2/2.0 MB | 540/909 kB | 123/243 kB
+Progress (4): 1.4/1.4 MB | 1.2/2.0 MB | 540/909 kB | 123/243 kB
+Progress (4): 1.4/1.4 MB | 1.2/2.0 MB | 556/909 kB | 123/243 kB
+Progress (4): 1.4/1.4 MB | 1.2/2.0 MB | 556/909 kB | 139/243 kB
+Progress (4): 1.4 MB | 1.2/2.0 MB | 556/909 kB | 139/243 kB    
+Progress (4): 1.4 MB | 1.3/2.0 MB | 556/909 kB | 139/243 kB
+Progress (4): 1.4 MB | 1.3/2.0 MB | 556/909 kB | 139/243 kB
+Progress (4): 1.4 MB | 1.3/2.0 MB | 573/909 kB | 139/243 kB
+Progress (4): 1.4 MB | 1.3/2.0 MB | 573/909 kB | 156/243 kB
+Progress (4): 1.4 MB | 1.3/2.0 MB | 573/909 kB | 156/243 kB
+Progress (4): 1.4 MB | 1.3/2.0 MB | 573/909 kB | 172/243 kB
+                                                           
+Downloaded from central: https://repo.maven.apache.org/maven2/net/java/dev/jna/jna-platform/5.17.0/jna-platform-5.17.0.jar (1.4 MB at 2.5 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/antlr/antlr4-runtime/4.7.2/antlr4-runtime-4.7.2.jar
+Progress (3): 1.3/2.0 MB | 589/909 kB | 172/243 kB
+Progress (3): 1.3/2.0 MB | 589/909 kB | 188/243 kB
+Progress (3): 1.3/2.0 MB | 589/909 kB | 188/243 kB
+Progress (3): 1.3/2.0 MB | 605/909 kB | 188/243 kB
+Progress (3): 1.3/2.0 MB | 605/909 kB | 205/243 kB
+Progress (3): 1.3/2.0 MB | 605/909 kB | 205/243 kB
+Progress (4): 1.3/2.0 MB | 605/909 kB | 205/243 kB | 7.7/157 kB
+Progress (4): 1.3/2.0 MB | 605/909 kB | 205/243 kB | 12/157 kB 
+Progress (4): 1.3/2.0 MB | 622/909 kB | 205/243 kB | 12/157 kB
+Progress (4): 1.3/2.0 MB | 622/909 kB | 205/243 kB | 12/157 kB
+Progress (4): 1.3/2.0 MB | 622/909 kB | 221/243 kB | 12/157 kB
+Progress (4): 1.3/2.0 MB | 622/909 kB | 221/243 kB | 29/157 kB
+Progress (4): 1.3/2.0 MB | 622/909 kB | 238/243 kB | 29/157 kB
+Progress (4): 1.3/2.0 MB | 622/909 kB | 243 kB | 29/157 kB    
+Progress (4): 1.3/2.0 MB | 638/909 kB | 243 kB | 29/157 kB
+                                                          
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5-h2/5.3.6/httpcore5-h2-5.3.6.jar (243 kB at 412 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-loader-tools/4.0.2/spring-boot-loader-tools-4.0.2.jar
+Progress (3): 1.3/2.0 MB | 655/909 kB | 29/157 kB
+Progress (3): 1.4/2.0 MB | 655/909 kB | 29/157 kB
+Progress (3): 1.4/2.0 MB | 655/909 kB | 45/157 kB
+Progress (3): 1.4/2.0 MB | 655/909 kB | 45/157 kB
+Progress (3): 1.4/2.0 MB | 671/909 kB | 45/157 kB
+Progress (3): 1.4/2.0 MB | 671/909 kB | 61/157 kB
+Progress (3): 1.4/2.0 MB | 687/909 kB | 61/157 kB
+Progress (3): 1.4/2.0 MB | 687/909 kB | 61/157 kB
+Progress (3): 1.4/2.0 MB | 704/909 kB | 61/157 kB
+Progress (3): 1.4/2.0 MB | 704/909 kB | 61/157 kB
+Progress (3): 1.4/2.0 MB | 704/909 kB | 78/157 kB
+Progress (3): 1.4/2.0 MB | 720/909 kB | 78/157 kB
+Progress (3): 1.4/2.0 MB | 720/909 kB | 78/157 kB
+Progress (3): 1.4/2.0 MB | 720/909 kB | 94/157 kB
+Progress (3): 1.4/2.0 MB | 720/909 kB | 111/157 kB
+Progress (3): 1.4/2.0 MB | 720/909 kB | 127/157 kB
+Progress (3): 1.4/2.0 MB | 720/909 kB | 143/157 kB
+Progress (3): 1.4/2.0 MB | 737/909 kB | 143/157 kB
+Progress (3): 1.4/2.0 MB | 737/909 kB | 143/157 kB
+Progress (3): 1.4/2.0 MB | 737/909 kB | 157 kB    
+Progress (3): 1.4/2.0 MB | 753/909 kB | 157 kB
+Progress (3): 1.4/2.0 MB | 769/909 kB | 157 kB
+Progress (3): 1.5/2.0 MB | 769/909 kB | 157 kB
+Progress (3): 1.5/2.0 MB | 786/909 kB | 157 kB
+Progress (3): 1.5/2.0 MB | 786/909 kB | 157 kB
+Progress (3): 1.5/2.0 MB | 802/909 kB | 157 kB
+Progress (3): 1.5/2.0 MB | 802/909 kB | 157 kB
+Progress (3): 1.5/2.0 MB | 818/909 kB | 157 kB
+Progress (3): 1.5/2.0 MB | 818/909 kB | 157 kB
+Progress (3): 1.5/2.0 MB | 818/909 kB | 157 kB
+Progress (3): 1.5/2.0 MB | 818/909 kB | 157 kB
+                                              
+Downloaded from central: https://repo.maven.apache.org/maven2/org/tomlj/tomlj/1.0.0/tomlj-1.0.0.jar (157 kB at 257 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-common-artifact-filters/3.4.0/maven-common-artifact-filters-3.4.0.jar
+Progress (3): 1.5/2.0 MB | 818/909 kB | 7.7/338 kB
+Progress (3): 1.5/2.0 MB | 818/909 kB | 16/338 kB 
+Progress (3): 1.5/2.0 MB | 818/909 kB | 28/338 kB
+Progress (3): 1.5/2.0 MB | 835/909 kB | 28/338 kB
+Progress (3): 1.6/2.0 MB | 835/909 kB | 28/338 kB
+Progress (3): 1.6/2.0 MB | 835/909 kB | 28/338 kB
+Progress (3): 1.6/2.0 MB | 835/909 kB | 44/338 kB
+Progress (3): 1.6/2.0 MB | 851/909 kB | 44/338 kB
+Progress (3): 1.6/2.0 MB | 851/909 kB | 61/338 kB
+Progress (3): 1.6/2.0 MB | 851/909 kB | 61/338 kB
+Progress (3): 1.6/2.0 MB | 868/909 kB | 61/338 kB
+Progress (3): 1.6/2.0 MB | 868/909 kB | 77/338 kB
+Progress (3): 1.6/2.0 MB | 884/909 kB | 77/338 kB
+Progress (3): 1.6/2.0 MB | 884/909 kB | 77/338 kB
+Progress (3): 1.6/2.0 MB | 884/909 kB | 93/338 kB
+Progress (3): 1.6/2.0 MB | 900/909 kB | 93/338 kB
+Progress (3): 1.6/2.0 MB | 909 kB | 93/338 kB    
+Progress (3): 1.6/2.0 MB | 909 kB | 93/338 kB
+Progress (3): 1.6/2.0 MB | 909 kB | 110/338 kB
+Progress (3): 1.6/2.0 MB | 909 kB | 110/338 kB
+Progress (3): 1.6/2.0 MB | 909 kB | 126/338 kB
+                                              
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5/5.3.6/httpcore5-5.3.6.jar (909 kB at 1.4 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-util/1.4.1/maven-resolver-util-1.4.1.jar
+Progress (2): 1.7/2.0 MB | 126/338 kB
+Progress (2): 1.7/2.0 MB | 143/338 kB
+Progress (2): 1.7/2.0 MB | 143/338 kB
+Progress (3): 1.7/2.0 MB | 143/338 kB | 7.7/332 kB
+Progress (3): 1.7/2.0 MB | 143/338 kB | 16/332 kB 
+Progress (3): 1.7/2.0 MB | 143/338 kB | 32/332 kB
+Progress (3): 1.7/2.0 MB | 159/338 kB | 32/332 kB
+Progress (3): 1.7/2.0 MB | 159/338 kB | 48/332 kB
+Progress (3): 1.7/2.0 MB | 159/338 kB | 48/332 kB
+Progress (3): 1.7/2.0 MB | 175/338 kB | 48/332 kB
+Progress (3): 1.7/2.0 MB | 175/338 kB | 48/332 kB
+Progress (3): 1.7/2.0 MB | 175/338 kB | 65/332 kB
+Progress (3): 1.7/2.0 MB | 175/338 kB | 65/332 kB
+Progress (3): 1.7/2.0 MB | 192/338 kB | 65/332 kB
+Progress (3): 1.7/2.0 MB | 192/338 kB | 81/332 kB
+Progress (3): 1.7/2.0 MB | 192/338 kB | 98/332 kB
+Progress (3): 1.7/2.0 MB | 192/338 kB | 98/332 kB
+Progress (3): 1.7/2.0 MB | 208/338 kB | 98/332 kB
+Progress (3): 1.7/2.0 MB | 208/338 kB | 98/332 kB
+Progress (4): 1.7/2.0 MB | 208/338 kB | 98/332 kB | 7.7/58 kB
+Progress (4): 1.7/2.0 MB | 208/338 kB | 98/332 kB | 16/58 kB 
+Progress (4): 1.7/2.0 MB | 208/338 kB | 98/332 kB | 28/58 kB
+Progress (4): 1.7/2.0 MB | 208/338 kB | 115/332 kB | 28/58 kB
+Progress (4): 1.7/2.0 MB | 225/338 kB | 115/332 kB | 28/58 kB
+Progress (4): 1.8/2.0 MB | 225/338 kB | 115/332 kB | 28/58 kB
+Progress (4): 1.8/2.0 MB | 225/338 kB | 115/332 kB | 44/58 kB
+Progress (4): 1.8/2.0 MB | 225/338 kB | 131/332 kB | 44/58 kB
+Progress (4): 1.8/2.0 MB | 241/338 kB | 131/332 kB | 44/58 kB
+Progress (4): 1.8/2.0 MB | 241/338 kB | 131/332 kB | 44/58 kB
+Progress (4): 1.8/2.0 MB | 241/338 kB | 131/332 kB | 58 kB   
+Progress (4): 1.8/2.0 MB | 241/338 kB | 147/332 kB | 58 kB
+Progress (4): 1.8/2.0 MB | 257/338 kB | 147/332 kB | 58 kB
+Progress (4): 1.8/2.0 MB | 257/338 kB | 147/332 kB | 58 kB
+                                                          
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-common-artifact-filters/3.4.0/maven-common-artifact-filters-3.4.0.jar (58 kB at 87 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-api/1.4.1/maven-resolver-api-1.4.1.jar
+Progress (3): 1.8/2.0 MB | 257/338 kB | 164/332 kB
+Progress (3): 1.8/2.0 MB | 257/338 kB | 164/332 kB
+Progress (3): 1.8/2.0 MB | 274/338 kB | 164/332 kB
+Progress (3): 1.8/2.0 MB | 290/338 kB | 164/332 kB
+Progress (3): 1.8/2.0 MB | 290/338 kB | 180/332 kB
+Progress (3): 1.8/2.0 MB | 290/338 kB | 180/332 kB
+Progress (4): 1.8/2.0 MB | 290/338 kB | 180/332 kB | 7.7/168 kB
+Progress (4): 1.8/2.0 MB | 290/338 kB | 180/332 kB | 16/168 kB 
+Progress (4): 1.8/2.0 MB | 290/338 kB | 197/332 kB | 16/168 kB
+Progress (4): 1.8/2.0 MB | 290/338 kB | 197/332 kB | 32/168 kB
+Progress (4): 1.8/2.0 MB | 306/338 kB | 197/332 kB | 32/168 kB
+Progress (4): 1.8/2.0 MB | 306/338 kB | 197/332 kB | 32/168 kB
+Progress (4): 1.8/2.0 MB | 323/338 kB | 197/332 kB | 32/168 kB
+Progress (4): 1.8/2.0 MB | 323/338 kB | 213/332 kB | 32/168 kB
+Progress (4): 1.8/2.0 MB | 323/338 kB | 213/332 kB | 49/168 kB
+Progress (4): 1.9/2.0 MB | 323/338 kB | 213/332 kB | 49/168 kB
+Progress (4): 1.9/2.0 MB | 323/338 kB | 229/332 kB | 49/168 kB
+Progress (4): 1.9/2.0 MB | 323/338 kB | 229/332 kB | 65/168 kB
+Progress (4): 1.9/2.0 MB | 338 kB | 229/332 kB | 65/168 kB    
+Progress (4): 1.9/2.0 MB | 338 kB | 229/332 kB | 65/168 kB
+Progress (4): 1.9/2.0 MB | 338 kB | 246/332 kB | 65/168 kB
+Progress (4): 1.9/2.0 MB | 338 kB | 246/332 kB | 81/168 kB
+Progress (4): 1.9/2.0 MB | 338 kB | 246/332 kB | 81/168 kB
+                                                          
+Downloaded from central: https://repo.maven.apache.org/maven2/org/antlr/antlr4-runtime/4.7.2/antlr4-runtime-4.7.2.jar (338 kB at 481 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-shade-plugin/3.6.0/maven-shade-plugin-3.6.0.jar
+Progress (3): 1.9/2.0 MB | 246/332 kB | 98/168 kB
+Progress (3): 1.9/2.0 MB | 262/332 kB | 98/168 kB
+Progress (3): 1.9/2.0 MB | 279/332 kB | 98/168 kB
+Progress (3): 1.9/2.0 MB | 279/332 kB | 98/168 kB
+Progress (3): 1.9/2.0 MB | 279/332 kB | 114/168 kB
+Progress (3): 1.9/2.0 MB | 279/332 kB | 114/168 kB
+Progress (3): 1.9/2.0 MB | 295/332 kB | 114/168 kB
+Progress (4): 1.9/2.0 MB | 295/332 kB | 114/168 kB | 7.7/149 kB
+Progress (4): 1.9/2.0 MB | 295/332 kB | 114/168 kB | 16/149 kB 
+Progress (4): 1.9/2.0 MB | 295/332 kB | 114/168 kB | 25/149 kB
+Progress (4): 1.9/2.0 MB | 295/332 kB | 114/168 kB | 25/149 kB
+Progress (4): 1.9/2.0 MB | 295/332 kB | 131/168 kB | 25/149 kB
+Progress (4): 1.9/2.0 MB | 295/332 kB | 131/168 kB | 33/149 kB
+Progress (4): 1.9/2.0 MB | 311/332 kB | 131/168 kB | 33/149 kB
+Progress (4): 1.9/2.0 MB | 311/332 kB | 131/168 kB | 33/149 kB
+Progress (4): 1.9/2.0 MB | 311/332 kB | 147/168 kB | 33/149 kB
+Progress (4): 1.9/2.0 MB | 311/332 kB | 147/168 kB | 49/149 kB
+Progress (4): 1.9/2.0 MB | 328/332 kB | 147/168 kB | 49/149 kB
+Progress (4): 1.9/2.0 MB | 332 kB | 147/168 kB | 49/149 kB    
+Progress (4): 2.0/2.0 MB | 332 kB | 147/168 kB | 49/149 kB
+Progress (4): 2.0/2.0 MB | 332 kB | 163/168 kB | 49/149 kB
+Progress (4): 2.0/2.0 MB | 332 kB | 168 kB | 49/149 kB    
+Progress (4): 2.0/2.0 MB | 332 kB | 168 kB | 49/149 kB
+Progress (4): 2.0/2.0 MB | 332 kB | 168 kB | 66/149 kB
+Progress (4): 2.0/2.0 MB | 332 kB | 168 kB | 66/149 kB
+Progress (4): 2.0 MB | 332 kB | 168 kB | 66/149 kB    
+Progress (4): 2.0 MB | 332 kB | 168 kB | 82/149 kB
+                                                  
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-loader-tools/4.0.2/spring-boot-loader-tools-4.0.2.jar (332 kB at 457 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.7/asm-9.7.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-util/1.4.1/maven-resolver-util-1.4.1.jar (168 kB at 230 kB/s)
+Progress (2): 2.0 MB | 98/149 kB
+                                
+Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.7/asm-commons-9.7.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/net/java/dev/jna/jna/5.17.0/jna-5.17.0.jar (2.0 MB at 2.7 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.7/asm-tree-9.7.jar
+Progress (1): 115/149 kB
+Progress (1): 131/149 kB
+Progress (2): 131/149 kB | 7.7/150 kB
+Progress (2): 131/149 kB | 16/150 kB 
+Progress (2): 147/149 kB | 16/150 kB
+Progress (2): 149 kB | 16/150 kB    
+Progress (2): 149 kB | 32/150 kB
+                                
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-api/1.4.1/maven-resolver-api-1.4.1.jar (149 kB at 198 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/jdom/jdom2/2.0.6.1/jdom2-2.0.6.1.jar
+Progress (1): 48/150 kB
+Progress (1): 65/150 kB
+Progress (1): 81/150 kB
+Progress (2): 81/150 kB | 7.7/125 kB
+Progress (2): 81/150 kB | 12/125 kB 
+Progress (2): 81/150 kB | 28/125 kB
+Progress (2): 98/150 kB | 28/125 kB
+Progress (2): 98/150 kB | 44/125 kB
+Progress (3): 98/150 kB | 44/125 kB | 7.7/52 kB
+Progress (4): 98/150 kB | 44/125 kB | 7.7/52 kB | 7.7/73 kB
+Progress (4): 98/150 kB | 44/125 kB | 16/52 kB | 7.7/73 kB 
+Progress (4): 98/150 kB | 44/125 kB | 16/52 kB | 16/73 kB 
+Progress (4): 114/150 kB | 44/125 kB | 16/52 kB | 16/73 kB
+Progress (4): 114/150 kB | 44/125 kB | 32/52 kB | 16/73 kB
+Progress (4): 114/150 kB | 61/125 kB | 32/52 kB | 16/73 kB
+Progress (4): 114/150 kB | 61/125 kB | 32/52 kB | 32/73 kB
+Progress (4): 130/150 kB | 61/125 kB | 32/52 kB | 32/73 kB
+Progress (4): 130/150 kB | 61/125 kB | 48/52 kB | 32/73 kB
+Progress (4): 130/150 kB | 61/125 kB | 52 kB | 32/73 kB   
+Progress (4): 130/150 kB | 61/125 kB | 52 kB | 48/73 kB
+Progress (4): 130/150 kB | 77/125 kB | 52 kB | 48/73 kB
+Progress (4): 147/150 kB | 77/125 kB | 52 kB | 48/73 kB
+Progress (4): 150 kB | 77/125 kB | 52 kB | 48/73 kB    
+Progress (4): 150 kB | 94/125 kB | 52 kB | 48/73 kB
+Progress (4): 150 kB | 94/125 kB | 52 kB | 65/73 kB
+                                                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.7/asm-tree-9.7.jar (52 kB at 66 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.16.1/commons-io-2.16.1.jar
+Progress (3): 150 kB | 94/125 kB | 73 kB
+                                        
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-shade-plugin/3.6.0/maven-shade-plugin-3.6.0.jar (150 kB at 191 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/vafer/jdependency/2.10/jdependency-2.10.jar
+Progress (2): 110/125 kB | 73 kB
+Progress (2): 115/125 kB | 73 kB
+Progress (3): 115/125 kB | 73 kB | 7.7/328 kB
+Progress (3): 115/125 kB | 73 kB | 16/328 kB 
+Progress (3): 115/125 kB | 73 kB | 25/328 kB
+                                            
+Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.7/asm-commons-9.7.jar (73 kB at 93 kB/s)
+Progress (2): 125 kB | 25/328 kB
+Progress (2): 125 kB | 41/328 kB
+                                
+Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.7/asm-9.7.jar (125 kB at 158 kB/s)
+Progress (1): 57/328 kB
+Progress (1): 74/328 kB
+Progress (1): 90/328 kB
+Progress (1): 106/328 kB
+Progress (1): 123/328 kB
+Progress (1): 139/328 kB
+Progress (2): 139/328 kB | 3.4/509 kB
+Progress (2): 156/328 kB | 3.4/509 kB
+Progress (2): 156/328 kB | 20/509 kB 
+Progress (3): 156/328 kB | 20/509 kB | 7.7/416 kB
+Progress (3): 156/328 kB | 20/509 kB | 16/416 kB 
+Progress (3): 172/328 kB | 20/509 kB | 16/416 kB
+Progress (3): 172/328 kB | 32/509 kB | 16/416 kB
+Progress (3): 172/328 kB | 32/509 kB | 28/416 kB
+Progress (3): 188/328 kB | 32/509 kB | 28/416 kB
+Progress (3): 188/328 kB | 32/509 kB | 44/416 kB
+Progress (3): 188/328 kB | 48/509 kB | 44/416 kB
+Progress (3): 205/328 kB | 48/509 kB | 44/416 kB
+Progress (3): 205/328 kB | 48/509 kB | 61/416 kB
+Progress (3): 205/328 kB | 65/509 kB | 61/416 kB
+Progress (3): 221/328 kB | 65/509 kB | 61/416 kB
+Progress (3): 221/328 kB | 65/509 kB | 77/416 kB
+Progress (3): 221/328 kB | 81/509 kB | 77/416 kB
+Progress (3): 238/328 kB | 81/509 kB | 77/416 kB
+Progress (3): 238/328 kB | 81/509 kB | 94/416 kB
+Progress (3): 238/328 kB | 98/509 kB | 94/416 kB
+Progress (3): 254/328 kB | 98/509 kB | 94/416 kB
+Progress (3): 254/328 kB | 98/509 kB | 110/416 kB
+Progress (3): 254/328 kB | 114/509 kB | 110/416 kB
+Progress (3): 270/328 kB | 114/509 kB | 110/416 kB
+Progress (3): 270/328 kB | 114/509 kB | 126/416 kB
+Progress (3): 270/328 kB | 114/509 kB | 143/416 kB
+Progress (3): 287/328 kB | 114/509 kB | 143/416 kB
+Progress (3): 287/328 kB | 130/509 kB | 143/416 kB
+Progress (3): 303/328 kB | 130/509 kB | 143/416 kB
+Progress (3): 319/328 kB | 130/509 kB | 143/416 kB
+Progress (3): 319/328 kB | 130/509 kB | 159/416 kB
+Progress (3): 319/328 kB | 147/509 kB | 159/416 kB
+Progress (3): 328 kB | 147/509 kB | 159/416 kB    
+Progress (3): 328 kB | 147/509 kB | 175/416 kB
+Progress (3): 328 kB | 163/509 kB | 175/416 kB
+Progress (3): 328 kB | 163/509 kB | 192/416 kB
+                                              
+Downloaded from central: https://repo.maven.apache.org/maven2/org/jdom/jdom2/2.0.6.1/jdom2-2.0.6.1.jar (328 kB at 376 kB/s)
+Progress (2): 163/509 kB | 208/416 kB
+Progress (2): 180/509 kB | 208/416 kB
+Progress (2): 196/509 kB | 208/416 kB
+Progress (2): 196/509 kB | 225/416 kB
+Progress (2): 212/509 kB | 225/416 kB
+Progress (2): 212/509 kB | 241/416 kB
+Progress (2): 212/509 kB | 257/416 kB
+Progress (2): 229/509 kB | 257/416 kB
+Progress (2): 229/509 kB | 274/416 kB
+Progress (2): 245/509 kB | 274/416 kB
+Progress (2): 245/509 kB | 290/416 kB
+Progress (2): 245/509 kB | 307/416 kB
+Progress (2): 261/509 kB | 307/416 kB
+Progress (2): 261/509 kB | 323/416 kB
+Progress (2): 278/509 kB | 323/416 kB
+Progress (2): 278/509 kB | 339/416 kB
+Progress (2): 294/509 kB | 339/416 kB
+Progress (2): 294/509 kB | 356/416 kB
+Progress (2): 311/509 kB | 356/416 kB
+Progress (2): 311/509 kB | 372/416 kB
+Progress (2): 327/509 kB | 372/416 kB
+Progress (2): 327/509 kB | 388/416 kB
+Progress (2): 327/509 kB | 405/416 kB
+Progress (2): 343/509 kB | 405/416 kB
+Progress (2): 343/509 kB | 416 kB    
+Progress (2): 360/509 kB | 416 kB
+                                 
+Downloaded from central: https://repo.maven.apache.org/maven2/org/vafer/jdependency/2.10/jdependency-2.10.jar (416 kB at 449 kB/s)
+Progress (1): 376/509 kB
+Progress (1): 393/509 kB
+Progress (1): 409/509 kB
+Progress (1): 425/509 kB
+Progress (1): 442/509 kB
+Progress (1): 458/509 kB
+Progress (1): 474/509 kB
+Progress (1): 491/509 kB
+Progress (1): 507/509 kB
+Progress (1): 509 kB    
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.16.1/commons-io-2.16.1.jar (509 kB at 527 kB/s)
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.2)
+
+2026-03-03T13:26:55.146+01:00  INFO 20092 --- [actavio] [           main] com.actavio.actavio.ActavioApplication   : Starting ActavioApplication using Java 25 with PID 20092 (D:\salma\Taubetech_Projects\actavio_new\actavio\target\classes started by salma in D:\salma\Taubetech_Projects\actavio_new\actavio)
+2026-03-03T13:26:55.149+01:00  INFO 20092 --- [actavio] [           main] com.actavio.actavio.ActavioApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-03-03T13:26:55.704+01:00  INFO 20092 --- [actavio] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-03T13:26:55.750+01:00  INFO 20092 --- [actavio] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 38 ms. Found 2 JPA repository interfaces.
+2026-03-03T13:26:56.189+01:00  INFO 20092 --- [actavio] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-03-03T13:26:56.201+01:00  INFO 20092 --- [actavio] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-03T13:26:56.201+01:00  INFO 20092 --- [actavio] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-03-03T13:26:56.246+01:00  INFO 20092 --- [actavio] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1043 ms
+2026-03-03T13:26:56.378+01:00  INFO 20092 --- [actavio] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-03-03T13:26:56.417+01:00  INFO 20092 --- [actavio] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.1.Final
+2026-03-03T13:26:56.799+01:00  INFO 20092 --- [actavio] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-03T13:26:56.835+01:00  INFO 20092 --- [actavio] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-03T13:26:57.879+01:00  WARN 20092 --- [actavio] [           main] org.hibernate.orm.jdbc.error             : HHH000247: ErrorCode: 0, SQLState: 08001
+2026-03-03T13:26:57.879+01:00  WARN 20092 --- [actavio] [           main] org.hibernate.orm.jdbc.error             : Connection to localhost:5432 refused. Check that the hostname and port are correct and that the postmaster is accepting TCP/IP connections.
+2026-03-03T13:26:57.880+01:00  WARN 20092 --- [actavio] [           main] org.hibernate.orm.jdbc                   : HHH100046: Could not obtain connection to query JDBC database metadata
+
+org.hibernate.exception.JDBCConnectionException: Unable to obtain isolated JDBC connection [Connection to localhost:5432 refused. Check that the hostname and port are correct and that the postmaster is accepting TCP/IP connections.] [n/a]
+	at org.hibernate.exception.internal.SQLStateConversionDelegate.convert(SQLStateConversionDelegate.java:80) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:34) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:115) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:101) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:51) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironmentUsingJdbcMetadata(JdbcEnvironmentInitiator.java:366) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironment(JdbcEnvironmentInitiator.java:143) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:120) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:80) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.boot.registry.internal.StandardServiceRegistryImpl.initiateService(StandardServiceRegistryImpl.java:133) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:260) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.initializeService(AbstractServiceRegistryImpl.java:235) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.getService(AbstractServiceRegistryImpl.java:212) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.boot.model.relational.Database.<init>(Database.java:44) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.getDatabase(InFlightMetadataCollectorImpl.java:251) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.<init>(InFlightMetadataCollectorImpl.java:203) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:170) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1392) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.populateSessionFactoryBuilder(EntityManagerFactoryBuilderImpl.java:1472) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1454) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:66) ~[spring-orm-7.0.3.jar:7.0.3]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:433) ~[spring-orm-7.0.3.jar:7.0.3]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:416) ~[spring-orm-7.0.3.jar:7.0.3]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:396) ~[spring-orm-7.0.3.jar:7.0.3]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:409) ~[spring-orm-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1864) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1813) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:603) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:525) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:201) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:976) ~[spring-context-7.0.3.jar:7.0.3]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:620) ~[spring-context-7.0.3.jar:7.0.3]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143) ~[spring-boot-web-server-4.0.2.jar:4.0.2]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:756) ~[spring-boot-4.0.2.jar:4.0.2]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:445) ~[spring-boot-4.0.2.jar:4.0.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321) ~[spring-boot-4.0.2.jar:4.0.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1365) ~[spring-boot-4.0.2.jar:4.0.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-4.0.2.jar:4.0.2]
+	at com.actavio.actavio.ActavioApplication.main(ActavioApplication.java:10) ~[classes/:na]
+Caused by: org.postgresql.util.PSQLException: Connection to localhost:5432 refused. Check that the hostname and port are correct and that the postmaster is accepting TCP/IP connections.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:373) ~[postgresql-42.7.9.jar:42.7.9]
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57) ~[postgresql-42.7.9.jar:42.7.9]
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:290) ~[postgresql-42.7.9.jar:42.7.9]
+	at org.postgresql.Driver.makeConnection(Driver.java:448) ~[postgresql-42.7.9.jar:42.7.9]
+	at org.postgresql.Driver.connect(Driver.java:298) ~[postgresql-42.7.9.jar:42.7.9]
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144) ~[HikariCP-7.0.2.jar:na]
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:373) ~[HikariCP-7.0.2.jar:na]
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:210) ~[HikariCP-7.0.2.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488) ~[HikariCP-7.0.2.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:576) ~[HikariCP-7.0.2.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:97) ~[HikariCP-7.0.2.jar:na]
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:111) ~[HikariCP-7.0.2.jar:na]
+	at org.hibernate.engine.jdbc.connections.internal.DataSourceConnectionProvider.getConnection(DataSourceConnectionProvider.java:137) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess.obtainConnection(JdbcEnvironmentInitiator.java:508) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:48) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	... 37 common frames omitted
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:639) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:543) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:594) ~[na:na]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:284) ~[na:na]
+	at java.base/java.net.Socket.connect(Socket.java:659) ~[na:na]
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261) ~[postgresql-42.7.9.jar:42.7.9]
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122) ~[postgresql-42.7.9.jar:42.7.9]
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146) ~[postgresql-42.7.9.jar:42.7.9]
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289) ~[postgresql-42.7.9.jar:42.7.9]
+	... 51 common frames omitted
+
+2026-03-03T13:26:57.886+01:00 ERROR 20092 --- [actavio] [           main] j.LocalContainerEntityManagerFactoryBean : Failed to initialize JPA EntityManagerFactory: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)
+2026-03-03T13:26:57.887+01:00  WARN 20092 --- [actavio] [           main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/hibernate/autoconfigure/HibernateJpaConfiguration.class]: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)
+2026-03-03T13:26:57.889+01:00  INFO 20092 --- [actavio] [           main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-03-03T13:26:57.901+01:00  INFO 20092 --- [actavio] [           main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-03-03T13:26:57.911+01:00 ERROR 20092 --- [actavio] [           main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/hibernate/autoconfigure/HibernateJpaConfiguration.class]: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1817) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:603) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:525) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:201) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:976) ~[spring-context-7.0.3.jar:7.0.3]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:620) ~[spring-context-7.0.3.jar:7.0.3]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143) ~[spring-boot-web-server-4.0.2.jar:4.0.2]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:756) ~[spring-boot-4.0.2.jar:4.0.2]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:445) ~[spring-boot-4.0.2.jar:4.0.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321) ~[spring-boot-4.0.2.jar:4.0.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1365) ~[spring-boot-4.0.2.jar:4.0.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-4.0.2.jar:4.0.2]
+	at com.actavio.actavio.ActavioApplication.main(ActavioApplication.java:10) ~[classes/:na]
+Caused by: org.hibernate.service.spi.ServiceException: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:273) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.initializeService(AbstractServiceRegistryImpl.java:235) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.getService(AbstractServiceRegistryImpl.java:212) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.boot.model.relational.Database.<init>(Database.java:44) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.getDatabase(InFlightMetadataCollectorImpl.java:251) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.<init>(InFlightMetadataCollectorImpl.java:203) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:170) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1392) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.populateSessionFactoryBuilder(EntityManagerFactoryBuilderImpl.java:1472) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1454) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:66) ~[spring-orm-7.0.3.jar:7.0.3]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:433) ~[spring-orm-7.0.3.jar:7.0.3]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:416) ~[spring-orm-7.0.3.jar:7.0.3]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:396) ~[spring-orm-7.0.3.jar:7.0.3]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:409) ~[spring-orm-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1864) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1813) ~[spring-beans-7.0.3.jar:7.0.3]
+	... 15 common frames omitted
+Caused by: org.hibernate.HibernateException: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)
+	at org.hibernate.engine.jdbc.dialect.internal.DialectFactoryImpl.determineDialect(DialectFactoryImpl.java:190) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.engine.jdbc.dialect.internal.DialectFactoryImpl.buildDialect(DialectFactoryImpl.java:86) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironmentWithDefaults(JdbcEnvironmentInitiator.java:200) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironmentUsingJdbcMetadata(JdbcEnvironmentInitiator.java:452) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironment(JdbcEnvironmentInitiator.java:143) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:120) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:80) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.boot.registry.internal.StandardServiceRegistryImpl.initiateService(StandardServiceRegistryImpl.java:133) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:260) ~[hibernate-core-7.2.1.Final.jar:7.2.1.Final]
+	... 31 common frames omitted
+
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  9.420 s
+[INFO] Finished at: 2026-03-03T13:26:57+01:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:4.0.2:run (default-cli) on project actavio: Process terminated with exit code: 1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
